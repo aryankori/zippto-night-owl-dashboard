@@ -1,0 +1,6 @@
+city,night_orders,actual_orders_per_store_night,contribution_before_refund,contribution_after_refund,breakeven_before_refund,breakeven_after_refund,margin_per_order_before_refund,total_margin_after_refund,margin_after_refund_per_night
+Bengaluru,10070,45.0,49.39,36.11,46.6,63.7,-1.77,-151620.88,-2708.0
+Mumbai,8973,40.1,48.01,34.69,47.9,66.3,-9.41,-203950.19,-3642.0
+Gurugram,5239,23.4,47.68,34.81,48.2,66.1,-50.65,-332843.36,-5944.0
+Hyderabad,5061,22.6,49.65,38.16,46.3,60.3,-52.14,-322097.27,-5752.0
+All cities,29343,32.7,48.71,35.79,47.2,64.3,-21.52,-1010511.71,-18045.0

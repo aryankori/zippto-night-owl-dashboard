@@ -1,0 +1,16 @@
+item,value
+Users in the free_delivery group,21098
+Night orders placed by the free group,15754
+Extra night orders from free delivery (rate gap x free users),2037.574681848628
+Fee given up: Rs 25 x every night order of the free group (Rs),393850.0
+Fee given up per extra night order (Rs),193.293528580102
+Variable margin per free-group night order after refunds (Rs),24.395872172146756
+Night orders the free group would have placed anyway (control rate x free users),13716.425318151372
+Fee lost on those orders: Rs 25 x each (Rs),342910.6329537843
+Extra orders needed to pay back the fee lost,14056.09238046804
+Extra orders actually gained,2037.574681848628
+"Margin per user, free minus control, after refunds (Rs)",-13.644320731327674
+   95% CI low (Rs),-15.383801740275583
+   95% CI high (Rs),-11.904839722379766
+   p-value,3.446735378596669e-53
+"Total effect on variable margin, free group over 8 weeks (Rs)",-287867.87878955127

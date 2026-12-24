@@ -1,0 +1,9 @@
+[client]
+toolbarMode = "viewer"
+showErrorDetails = "none"
+
+[server]
+enableStaticServing = false
+
+[browser]
+gatherUsageStats = false

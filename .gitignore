@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.streamlit/secrets.toml
+
+# order-level files must never be added here
+orders*
+order_econ*
+customers*
+refunds*
+experiment_assignment*

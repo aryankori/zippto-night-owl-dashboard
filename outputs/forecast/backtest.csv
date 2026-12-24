@@ -1,0 +1,5 @@
+method,mae_per_night,mape_pct,forecast_total,actual_total,total_error_pct,next_28_nights
+"Last week's nightly average, repeated",15.13,3.01,14240.0,14280.0,-0.28,14152.0
+Average of all past nights,29.26,5.9,15063.0,14280.0,5.48,14671.5
+Straight line through past nights,36.8,7.14,13383.64,14280.0,-6.28,13450.2
+Flat base plus fading extra,19.96,3.91,13966.26,14280.0,-2.2,13815.29
