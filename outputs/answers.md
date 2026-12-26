@@ -1,6 +1,6 @@
 # Answers to the business questions (Q1 to Q12)
 
-Q12 is the experiment headline; its confidence intervals are in outputs/experiment.md. Queries are in `sql/questions/`. Run `python pipeline/run_m1.py` then `python pipeline/run_m2_m3.py` to reproduce.
+Q12 is the experiment headline; its confidence intervals are in outputs/experiment.md. Queries are in `sql/questions/`. Run `python pipeline/run_cleaning.py` then `python pipeline/run_economics.py` to reproduce.
 
 | # | Question | Answer | Query |
 |---|---|---|---|

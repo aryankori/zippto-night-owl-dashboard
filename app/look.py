@@ -26,7 +26,7 @@ WAVE = Path(__file__).resolve().parent / "art" / "great-wave.webp"
 CSS = """<style>
 /* less empty space above and beside the page */
 header[data-testid="stHeader"] { height: 2.75rem; background: transparent; }
-.stMainBlockContainer { padding: 1rem 2.5rem 3rem; }
+.stMainBlockContainer { padding: 2.75rem 2.5rem 3rem; }   /* top: clear of Streamlit's own buttons */
 .stMainBlockContainer > [data-testid="stVerticalBlock"] { gap: 0.6rem; }
 
 /* headings: wide and heavy, like the portfolio */
