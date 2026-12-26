@@ -28,7 +28,7 @@ python -m pip install -r requirements.txt
 streamlit run app/streamlit_app.py
 ```
 
-The page opens at http://localhost:8501. With no filter it shows 173,726 delivered orders, a night share of 16.89% and a refund rate of 1.94%.
+The page opens at http://localhost:8501. The first screen gives the answer (night orders lose money), the decision and three numbers. With no filter, "All headline numbers for this selection" shows 173,726 delivered orders, a night share of 16.89% and a refund rate of 1.94%.
 
 To rebuild the tables in `data/` after the analysis changes, run the pipeline in the public repo first, then:
 
@@ -49,12 +49,13 @@ The script stops if a cell would cover fewer than 5 orders or customers, or if a
 ## Project structure
 
 ```text
-app/            the dashboard (streamlit_app.py), its maths (kpis.py) and the question box (ask.py)
+app/            the page (streamlit_app.py), its look and charts (look.py), maths (kpis.py) and question box (ask.py)
+app/art/        the print in the top band: The Great Wave, after Hokusai, about 1831 (public domain work, the copy my portfolio uses)
 data/           summed tables: by store, by date, by hour, and night repeat customers
 outputs/        small result tables and the 12 answers, copied from the public repo
 build_data.py   turns the order rows on my machine into the tables in data/
 tests/          number checks, question box checks, app checks, privacy checks
-.streamlit/     app settings
+.streamlit/     app settings and the colour and font theme
 ```
 
 ## Tests
@@ -77,6 +78,7 @@ uv run --no-project --with playwright python tests/check_live.py http://localhos
 - Python 3.13
 - Streamlit, pandas, DuckDB, Altair, PyArrow (versions pinned in `requirements.txt`)
 - Streamlit Community Cloud
+- Archivo font (SIL Open Font License), loaded by the viewer's browser from Google Fonts
 
 ## Status
 

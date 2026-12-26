@@ -7,3 +7,27 @@ enableStaticServing = false
 
 [browser]
 gatherUsageStats = false
+
+# the same look as the portfolio: paper, ink, one blue, square corners, Archivo
+[theme]
+base = "light"
+primaryColor = "#1D2BC4"
+backgroundColor = "#FBFBF7"
+secondaryBackgroundColor = "#F0F0EA"
+textColor = "#0B0C14"
+linkColor = "#1D2BC4"
+borderColor = "#0B0C14"
+dataframeBorderColor = "#C9C9C2"
+baseRadius = "none"
+font = "Archivo:https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap"
+headingFontWeights = [900, 800, 800]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 800
+
+[theme.sidebar]
+primaryColor = "#7C86E0"
+backgroundColor = "#0B0C14"
+secondaryBackgroundColor = "#1C1D2B"
+textColor = "#FBFBF7"
+linkColor = "#AEB5F5"
+borderColor = "#565870"
