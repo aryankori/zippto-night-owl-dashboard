@@ -17,6 +17,8 @@ Q12 is the experiment headline; its confidence intervals are in outputs/experime
 | 11 | Raw rows stamped in UTC | utc_rows=102,224, legacy_pos_rows=102,224 | `sql/questions/q11.sql` |
 | 12 | Night orders per assigned user, free delivery vs control, % lift | free_users=21,098, control_users=20,902, free_night_orders=15,754, control_night_orders=13,589, free_per_user=0.7467, control_per_user=0.6501, lift_pct=14.85 | `sql/questions/q12.sql` |
 
+**Read question 5 with care.** Night has the higher on-time share because its promise is longer: 15 minutes against 10 by day. Within the same 10 minutes, night delivers 28.35% and day 66.58%; the median delivery takes 13 minutes at night and 9 by day (`sql/memo_evidence/08_on_time_same_limit.sql`).
+
 ## Detail
 
 ### Q1. Delivered orders after cleaning (all 16 weeks)
